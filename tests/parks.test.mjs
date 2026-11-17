@@ -45,3 +45,9 @@ test('detail parser does not misread included admission or generic account boile
   const d=parseDetail({url:'https://www.nycgovparks.org/events/2026/10/24/example',markdown:'# Family Art\n**Saturday, October 24, 2026**\n**10:00 a.m.**– **1:00 p.m.**\nMake art with family.\n### Location\n**Wave Hill**\nBronx\n[Directions](https://maps.google.com/maps?q=loc:40.8987,-73.9125)\n### Cost\nFree with admission to the grounds\n#### Create an Account\nCreate an account to register.\n### Categories\nArt'});
   assert.equal(d.cost,'Free with admission to the grounds');assert.equal(d.registration,'');assert.equal(d.region,'bronx');assert.deepEqual(d.coordinates,[40.8987,-73.9125]);assert.equal(d.body,'Make art with family.');
 });
+test('an explicitly empty category is zero, while an unreadable calendar remains unknown',()=>{
+  const empty=parseListing({url:'https://www.nycgovparks.org/events/fall-festivals/f2026-11-17/t2026-11-30',markdown:'## Fall Festivals Events\nNo events to view\nfrom November 17, 2026 to November 30, 2026\nSorry! There are no upcoming events in this category.'});
+  assert.equal(empty.total,0);assert.equal(empty.pageCount,1);assert.deepEqual(empty.events,[]);
+  assert.equal(parseListing({url:empty.url,markdown:'Access denied'}).total,null);
+  assert.equal(parseListing({url:empty.url,markdown:'Loading calendar…'}).total,null);
+});

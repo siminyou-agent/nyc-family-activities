@@ -1,9 +1,12 @@
 import {chromium} from '@playwright/test';
 import assert from 'node:assert/strict';
 import {mkdir,readFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
 import {DEFAULT_FILTERS as D,filterEvents} from '../public/lib.js';
-const data=JSON.parse(await readFile(new URL('../public/data/events.json',import.meta.url),'utf8'));
-data.sources=JSON.parse(await readFile(new URL('../public/data/sources.json',import.meta.url),'utf8')).sources;
+const directory=process.env.EDITION_DATA_DIR?pathToFileURL(resolve(process.env.EDITION_DATA_DIR)+'/'):new URL('../public/data/',import.meta.url);
+const data=JSON.parse(await readFile(new URL('events.json',directory),'utf8'));
+data.sources=JSON.parse(await readFile(new URL('sources.json',directory),'utf8')).sources;
 const expected=filters=>filterEvents(data,{...D,...filters}).length;
 const sampleDate=data.events[0].sessions[0].date;
 const sampleVenue=data.events.map(e=>data.translations.en.events[e.id].title).find(q=>expected({q})===1);

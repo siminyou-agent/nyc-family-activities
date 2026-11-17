@@ -20,7 +20,8 @@ export function parseListing(result) {
     const description=plain(block.split('\n').slice(timeLine+1).join('\n').split(/\*\*Category:|\*\*Free!|\*\*Pages:|Best For|Must See/)[0]);
     events.push({url,title:plain(match[1]),date:`${dateParts[1]}-${dateParts[2]}-${dateParts[3]}`,start:times[0] || null,end:times[1] || null,location,categories,free:/Free!/i.test(block),description,listing:result.url,raw:block.trim()});
   }
-  const total=Number(text.match(/out of ([\d,]+) events/)?.[1]?.replaceAll(',','') || text.match(/Currently viewing ([\d,]+) events/)?.[1]?.replaceAll(',','')) || null;
+  const totalText=text.match(/out of ([\d,]+) events/)?.[1] || text.match(/Currently viewing ([\d,]+) events/)?.[1];
+  const total=totalText!==undefined?Number(totalText.replaceAll(',','')):/No events to view|Sorry! There are no upcoming events in this category\./.test(text)?0:null;
   const pages=[...text.matchAll(/\/p(\d+)\)/g)].map(m=>Number(m[1]));
   return {url:result.url,total,pageCount:Math.max(1,...pages),events};
 }

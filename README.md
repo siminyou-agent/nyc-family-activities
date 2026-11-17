@@ -22,9 +22,9 @@ Open http://127.0.0.1:4317. The build output in `dist/` works on static hosting,
 
 ## Open data
 
-The current edition covers **November 10–23, 2026**, verified **November 10**, with **606 activities, 788 sessions, and 128 venues**. Collection coverage is incomplete and varies by organizer. The dataset is an edition, not a live inventory of registration availability.
+The current edition covers **November 17–30, 2026**, verified **November 17**, with **518 activities, 657 sessions, and 118 venues**. Collection coverage is incomplete and varies by organizer. The dataset is an edition, not a live inventory of registration availability.
 
-This edition reconciles NYC Parks’ 11 calendar pages (547 listings) and related categories, reads calendars from 48 of Nassau’s 54 member libraries, and includes selected BPL, NYPL and family-venue programs. Six Nassau calendars remain incomplete: Bethpage, East Rockaway, East Williston, Peninsula, Roosevelt and Williston Park. QPL’s calendar currently returns an official network-outage notice; no current QPL occurrences could be verified. BPL, NYPL and venue coverage is selective rather than exhaustive. Canceled, pickup-only, unresolved-location and implausible-time entries are excluded; membership, residency/card rules and uncertain registration remain explicit.
+This edition reconciles NYC Parks’ 10 calendar pages (480 listings) and related categories, reads calendars from 48 of Nassau’s 54 member libraries, and includes selected BPL, NYPL and family-venue programs. Six Nassau calendars remain incomplete: Bethpage, East Rockaway, East Williston, Peninsula, Roosevelt and Williston Park. QPL’s calendar currently returns an official network-outage notice; no current QPL occurrences could be verified. BPL, NYPL and venue coverage is selective rather than exhaustive. NYPL occurrences are checked against current public Apollo data. Canceled, pickup-only, virtual, unresolved-location and conflicting-time entries are excluded; membership, residency/card rules and uncertain registration remain explicit.
 
 - `public/data/events.json`: schema v1; activities, occurrences, public venues, English/Chinese copy, and official provenance.
 - `public/data/sessions.csv`: one row per occurrence, UTF-8, with bilingual titles and official links.
@@ -37,7 +37,7 @@ See [data format](docs/data.md), [collection](docs/collection.md), and [data lic
 
 ## Updates and publication
 
-The intended schedule is Tuesday at 08:00 America/New_York, covering the next 14 days. Collection uses an operator-run, agent-assisted process. The November 10 edition is the latest reviewed refresh. A schedule is not a guarantee of a fresh edition; blocked refreshes retain the previous reviewed edition.
+The intended schedule is Tuesday at 08:00 America/New_York, covering the next 14 days. Collection uses an operator-run, agent-assisted process. The November 17 edition is the latest reviewed refresh. A schedule is not a guarantee of a fresh edition; blocked refreshes retain the previous reviewed edition.
 
 This repository is the canonical source for website code and reviewed data. The release sequence is: collect into private staging → review sources and facts → validate/export/test → privacy review → commit and push to `main` → build and deploy that exact clean commit → verify the live artifacts. Partial candidates are not published over a successful edition.
 

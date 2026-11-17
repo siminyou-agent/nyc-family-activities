@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-17",
+  "range": {
+    "start": "2026-11-17",
+    "end": "2026-11-30"
+  },
+  "allCalendar": {
+    "pages": 10,
+    "reportedOccurrences": 480,
+    "parsedUniqueOccurrences": 480
+  },
+  "audits": [
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-11-17/t2026-11-30",
+      "total": 480,
+      "pagesExpected": 10,
+      "pagesReceived": 10,
+      "rows": 480,
+      "complete": true,
+      "missingFromAll": []
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/kids/f2026-11-17/t2026-11-30",
+      "total": 24,
+      "pagesExpected": 1,
+      "pagesReceived": 1,
+      "rows": 24,
+      "complete": true,
+      "missingFromAll": []
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/urbanparkrangers/f2026-11-17/t2026-11-30",
+      "total": 45,
+      "pagesExpected": 1,
+      "pagesReceived": 1,
+      "rows": 45,
+      "complete": true,
+      "missingFromAll": []
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/fall-festivals/f2026-11-17/t2026-11-30",
+      "total": 0,
+      "pagesExpected": 1,
+      "pagesReceived": 1,
+      "rows": 0,
+      "complete": true,
+      "missingFromAll": [],
+      "zeroEvidence": "Official page explicitly states No events to view for November 17 through November 30, 2026."
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/nature/f2026-11-17/t2026-11-30",
+      "total": 55,
+      "pagesExpected": 2,
+      "pagesReceived": 2,
+      "rows": 55,
+      "complete": true,
+      "missingFromAll": []
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/arts-and-crafts/f2026-11-17/t2026-11-30",
+      "total": 19,
+      "pagesExpected": 1,
+      "pagesReceived": 1,
+      "rows": 19,
+      "complete": true,
+      "missingFromAll": []
+    }
+  ],
+  "candidateOccurrences": 104,
+  "candidateGroups": 72,
+  "detailsVerified": 104,
+  "includedActivities": 63,
+  "includedSessions": 88,
+  "excluded": [
+    {
+      "title": "CANCELED: Hart Island Tour (South Island)",
+      "url": "https://www.nycgovparks.org/events/2026/11/17/hart-island-tour-south-island",
+      "reason": "Canceled official event",
+      "occurrences": 1
+    },
+    {
+      "title": "Senior Community Day",
+      "url": "https://www.nycgovparks.org/events/2026/11/18/senior-community-day",
+      "reason": "Senior program, not a child outing",
+      "occurrences": 1
+    },
+    {
+      "title": "Staten Island Shockwaves Swim Team",
+      "url": "https://www.nycgovparks.org/events/2026/11/20/staten-island-shockwaves-swim-team",
+      "reason": "Returning swim team members only; registration closed",
+      "occurrences": 6
+    },
+    {
+      "title": "NYRR Open Run: Highland Park",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-highland-park",
+      "reason": "Elton Street meeting heading conflicts with Cleveland Street directions",
+      "occurrences": 2
+    },
+    {
+      "title": "NYRR Open Run: Shore Road Park",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-shore-road-park",
+      "reason": "Shore Road meeting point conflicts with Cleveland Street/Jamaica Avenue directions",
+      "occurrences": 2
+    },
+    {
+      "title": "Show Rev. T. Wendell Foster Park Your Love! Volunteer Clean Up Event & Meet the Urban Park Rangers!",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/park-clean-up-at-rev-wendell-foster-park",
+      "reason": "Stewardship event with unresolved map location",
+      "occurrences": 1
+    },
+    {
+      "title": "Show Mill Pond Park Your Love stewardship event, with Special Guests Dutch & Dakota",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/volunteer-clean-up-event-at-mill-pond-park-with-special-gues",
+      "reason": "Stewardship event with unresolved map location",
+      "occurrences": 1
+    },
+    {
+      "title": "Historic New York: Mount Morris Fire Watch Tower",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/historic-new-york-mount-morris-fire-watch-tower",
+      "reason": "Published end time 15:00 conflicts with body stating access ends 14:45; no inferred end time",
+      "occurrences": 1
+    },
+    {
+      "title": "Plastics and the Planet",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/plastics-and-the-planet",
+      "reason": "Park cleanup/trash-audit stewardship rather than dedicated child outing",
+      "occurrences": 1
+    }
+  ],
+  "scheduleConflicts": [],
+  "included": [
+    {
+      "id": "parks-c5ba5a51635d",
+      "url": "https://www.nycgovparks.org/events/2026/11/17/tiny-tots-session-1",
+      "sessions": 4
+    },
+    {
+      "id": "parks-7b7ae395b2f3",
+      "url": "https://www.nycgovparks.org/events/2026/11/17/tiny-tots-session-2",
+      "sessions": 4
+    },
+    {
+      "id": "parks-5c75d6f6863a",
+      "url": "https://www.nycgovparks.org/events/2026/11/17/winter-lanterns-20261",
+      "sessions": 1
+    },
+    {
+      "id": "parks-aa3764d1b731",
+      "url": "https://www.nycgovparks.org/events/2026/11/17/nyrr-open-run-brooklyn-bridge-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-ffe7dde6d0bc",
+      "url": "https://www.nycgovparks.org/events/2026/11/18/le-carrousel-extravaganza",
+      "sessions": 3
+    },
+    {
+      "id": "parks-3dffb338a172",
+      "url": "https://www.nycgovparks.org/events/2026/11/18/arts-culture-fun-be-bold-ballet-programming",
+      "sessions": 2
+    },
+    {
+      "id": "parks-e42980894855",
+      "url": "https://www.nycgovparks.org/events/2026/11/19/nyrr-open-run-flushing-meadows-corona-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-a743c4866b36",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-canarsie-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-153e15c74ebf",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-st-marys-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-fdc22f0d10db",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-inwood-hill-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-19a923bb21bb",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-astoria-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-2fe8b56d9360",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-baisley-pond-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-13f6e142ace6",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-crocheron-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-cb204d248864",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-soundview-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-7d469e3a2f5e",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/discovery-hike-pond-and-freshwater-ecology",
+      "sessions": 1
+    },
+    {
+      "id": "parks-b7cfe02754c0",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/family-art-project-papery-partners",
+      "sessions": 2
+    },
+    {
+      "id": "parks-9da89ae5aec5",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/turkey-trot-5k",
+      "sessions": 1
+    },
+    {
+      "id": "parks-d2185ad5419f",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/nature-scavenger-hunt",
+      "sessions": 1
+    },
+    {
+      "id": "parks-abd881a834e5",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/birding-owls",
+      "sessions": 1
+    },
+    {
+      "id": "parks-65fcabbe50ab",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/introduction-to-fly-fishing",
+      "sessions": 1
+    },
+    {
+      "id": "parks-2915b255fade",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/forest-park-super-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-98c7559cc805",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/basketball-clinic-at-highbridge-recreation-center-ages-5-to-7",
+      "sessions": 2
+    },
+    {
+      "id": "parks-68c386c62462",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/beginner-fishing",
+      "sessions": 1
+    },
+    {
+      "id": "parks-863d78d330da",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/living-with-urban-coyotes",
+      "sessions": 1
+    },
+    {
+      "id": "parks-6a850472adc9",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/falling-for-nature-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-6cfd324877ae",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/historic-new-york-greenpoint-neighborhood-history",
+      "sessions": 1
+    },
+    {
+      "id": "parks-03588bde9c30",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/wagner-college-childrens-learn-to-swim-level-1",
+      "sessions": 2
+    },
+    {
+      "id": "parks-157dd9b67a06",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/astronomy-autumn-sky",
+      "sessions": 1
+    },
+    {
+      "id": "parks-5b186168fe83",
+      "url": "https://www.nycgovparks.org/events/2026/11/21/wagner-college-childrens-learn-to-swim-level-2",
+      "sessions": 2
+    },
+    {
+      "id": "parks-ecbbd8d9a77a",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/nyrr-open-run-cunningham-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-642bcb08e81f",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/nyrr-open-run-marine-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-310cbfd84919",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/nyrr-open-run-conference-house-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-0b3e30da5a14",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/birding-fall-migration",
+      "sessions": 1
+    },
+    {
+      "id": "parks-f4515a6111cc",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/outdoor-skills-knot-tying",
+      "sessions": 1
+    },
+    {
+      "id": "parks-0d8b1bcef4c8",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/nature-sketching",
+      "sessions": 1
+    },
+    {
+      "id": "parks-2467a81558de",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/autumn-mushroom-id-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-af029adb86e8",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/magnetic-archery",
+      "sessions": 1
+    },
+    {
+      "id": "parks-9a873ff7cf09",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/hibernation-and-brumation-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-e1d5e427639b",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/native-american-heritage-month-walking-lenapehoking",
+      "sessions": 1
+    },
+    {
+      "id": "parks-0a9a79e00fbe",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/seal-exploration",
+      "sessions": 1
+    },
+    {
+      "id": "parks-ca0df2d608e9",
+      "url": "https://www.nycgovparks.org/events/2026/11/22/freedom-seekers-stories-by-the-fire",
+      "sessions": 1
+    },
+    {
+      "id": "parks-b57403195f7e",
+      "url": "https://www.nycgovparks.org/events/2026/11/25/ranger-tot-time",
+      "sessions": 1
+    },
+    {
+      "id": "parks-d55b2fa868a2",
+      "url": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-hike-the-alley-giant",
+      "sessions": 1
+    },
+    {
+      "id": "parks-6100509ec801",
+      "url": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-hike1",
+      "sessions": 1
+    },
+    {
+      "id": "parks-f2d4132b8596",
+      "url": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-61379c51317d",
+      "url": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-super-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-320adc2ae9c9",
+      "url": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-hike-northern-manhattan-parks-super-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-374a31117bdf",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/family-art-project-grateful-for-trees-canvas-bags",
+      "sessions": 1
+    },
+    {
+      "id": "parks-c110ce04e1d1",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/hibernation-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-cbb8e92f59a5",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/nature-detective-trees-mystery-adventure",
+      "sessions": 1
+    },
+    {
+      "id": "parks-235af79c2651",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/outdoor-skills-fire-building",
+      "sessions": 1
+    },
+    {
+      "id": "parks-ed7584ce002b",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/orienteering-fundamentals",
+      "sessions": 1
+    },
+    {
+      "id": "parks-46d09352cc75",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/hidden-gems-of-queens-springfield-park",
+      "sessions": 1
+    },
+    {
+      "id": "parks-8f34cbfaa0fe",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/gather-around-the-campfire",
+      "sessions": 1
+    },
+    {
+      "id": "parks-80dc22bacc16",
+      "url": "https://www.nycgovparks.org/events/2026/11/28/natures-workshop-hand-weaving-and-crocheting",
+      "sessions": 1
+    },
+    {
+      "id": "parks-fbac08dedfb7",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/unplugged-nature-exploration-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-96cc0cae0161",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/hiking-club-series-split-rock",
+      "sessions": 1
+    },
+    {
+      "id": "parks-150416e4399d",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/birding-winter-birds",
+      "sessions": 1
+    },
+    {
+      "id": "parks-c88d58f36f09",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/nature-puppet-show",
+      "sessions": 1
+    },
+    {
+      "id": "parks-5164418877c7",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/exploring-nature-through-poetry",
+      "sessions": 1
+    },
+    {
+      "id": "parks-f48d02b8e206",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/discovery-hike-marine-mammals",
+      "sessions": 1
+    },
+    {
+      "id": "parks-2303e3fbdf36",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/fantastic-fungi-mushroom-id-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-d6278c12f1c3",
+      "url": "https://www.nycgovparks.org/events/2026/11/29/historic-new-york-gravesend",
+      "sessions": 1
+    }
+  ]
+}
