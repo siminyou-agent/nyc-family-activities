@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-11-17",
+  "checkedOn": "2026-12-01",
   "sources": [
     {
       "id": "nyc-parks",
@@ -8,12 +8,12 @@
       "hosts": [
         "www.nycgovparks.org"
       ],
-      "url": "https://www.nycgovparks.org/events/kids/f2026-11-17/t2026-11-30",
+      "url": "https://www.nycgovparks.org/events/kids/f2026-12-01/t2026-12-14",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮核对 11/17–11/30 总日历全部 10 页、480 条，以及儿童、Rangers、自然、手工和秋日节分类（秋日节明确为零）。104 个候选逐场取得详情；审核收录 63 项／88 场。取消、泳队限定、集合地点／时段冲突等排除；会员与付费入场限制另列。",
-        "en": "Reconciled all 10 pages / 480 listings for Nov 17–30 plus kids, Rangers, nature, arts/crafts and fall festivals (explicitly zero). Retrieved 104 current candidate details; includes 63 activities / 88 sessions after excluding canceled, team-only and conflicting time/meeting-point items. Membership and paid-admission rules labeled."
+        "zh": "本轮核对 12/1–12/14 总日历全部 12 页、580 条，及儿童、Rangers、自然、手工、秋日节分类；112 个候选逐场取得详情。审核收录 65 项／91 场。取消、成人、泳队限定、地点冲突等排除，会员与收费限制另列。",
+        "en": "Reconciled all 12 calendar pages / 580 listings for Dec 1–14 and related categories. Retrieved 112 candidate details; includes 65 activities / 91 sessions. Canceled, adult, team-only and conflicting-location items excluded; membership and fees explicit."
       },
       "auditPath": "./data/parks_coverage.json"
     },
@@ -26,10 +26,10 @@
       ],
       "url": "https://discover.bklynlibrary.org/?event=true&eventage=Birth+to+Five+Years%7C%7CKids",
       "status": "partial",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "重新读取儿童搜索首页和 20 个当前详情，选收 11/17 两家分馆两项；取材料及未逐项审核项目不收录。未遍历全部搜索页或逐馆逐日全量。",
-        "en": "Reread the first children’s search page and 20 current details; includes two selected Nov 17 programs at two branches. Pickup kits and unreviewed programs excluded. Not all search pages or branches/dates covered."
+        "zh": "重读本期搜索入口与 20 个详情，选收 12/1 两个儿童项目；成人、取材料和地点未审核项目不收录。未遍历全部搜索页。",
+        "en": "Reread current search entry and 20 details; selected two Dec 1 child programs. Adult, pickup-only and unreviewed-location items excluded; not all search pages traversed."
       }
     },
     {
@@ -42,10 +42,10 @@
       ],
       "url": "https://www.queenslibrary.org/calendar?searchField=*&category=calendar&fromlink=calendar&searchFilter=",
       "status": "limited",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重试官方入口仍返回网络中断／勒索软件公告，提示节目可能受影响；未取得可核实的本期日历，未沿用旧场次。",
-        "en": "Retried official calendar; still returns a network-outage/ransomware notice warning programs may be affected. No verifiable current calendar or carried-forward occurrences."
+        "zh": "直连被重置，替代读取已恢复官方日历首页，发现本期项目；尚未完整取得儿童搜索、分页和专场地点核验，不收录推测场次。",
+        "en": "Direct connection reset; alternate retrieval recovered the official calendar first page with current programs. Child search, pagination and individual location verification incomplete; no inferred occurrences."
       }
     },
     {
@@ -57,10 +57,10 @@
       ],
       "url": "https://www.nypl.org/events/calendar",
       "status": "partial",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮原始官方 HTML 的公开 Apollo 状态核实 6 项，仅读取 confirmed 场次。8 个入口中一个无 Event 数据、一个无窗口内日期；总日历与直连仍受挑战，非逐馆全量。",
-        "en": "Verified six programs via current official raw-HTML Apollo state, confirmed dates only. Of eight entries, one had no Event entity and one no dates in range. Calendar/direct access challenged; not exhaustive by branch."
+        "zh": "重新获取 18 个官方 HTML 并读取公开 Apollo 数据。只选有 confirmed 日期与已核实地图地点的项目；新地点／外部地点、无本期日期的项目排除；非逐馆全量。",
+        "en": "Fetched 18 official raw-HTML pages and read public Apollo data. Included confirmed dates at verified map venues; new/external locations and entries without current dates excluded. Not exhaustive by branch."
       }
     },
     {
@@ -72,10 +72,10 @@
       ],
       "url": "https://bronxzoo.com/boo-at-the-zoo",
       "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重读官方入口；本期仅收录逐项核实的活动，非全量日历。无明确本期时段或地点的项目不推测场次。",
+        "en": "Official entry reread this run; only individually verified programs included, not an exhaustive calendar. No inferred dates or locations."
       }
     },
     {
@@ -88,10 +88,10 @@
       ],
       "url": "https://bryantpark.org/calendar",
       "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重读官方入口；本期仅收录逐项核实的活动，非全量日历。无明确本期时段或地点的项目不推测场次。",
+        "en": "Official entry reread this run; only individually verified programs included, not an exhaustive calendar. No inferred dates or locations."
       }
     },
     {
@@ -104,10 +104,10 @@
       ],
       "url": "https://www.queensfarm.org/",
       "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重读官方入口；本期仅收录逐项核实的活动，非全量日历。无明确本期时段或地点的项目不推测场次。",
+        "en": "Official entry reread this run; only individually verified programs included, not an exhaustive calendar. No inferred dates or locations."
       }
     },
     {
@@ -119,10 +119,10 @@
       ],
       "url": "https://www.brooklynkids.org/events/",
       "status": "partial",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重新读取官方入口和选定本期专场；只保留已核实日期、时段及地点。费用、会员、资格和预约要求另列；非全量场馆日历。",
-        "en": "Reread official entry and selected current programs. Includes only verified dates, times and venues; fees, membership, eligibility and booking labeled. Not an exhaustive venue calendar."
+        "zh": "重读当前日历及专场，选收已核实的 12/2–12/9 开放时段、动物、艺术及会员活动。其余日期未穷尽；门票／会员要求另列。",
+        "en": "Reread current calendar and details; selected verified Dec 2–9 open-play, animal, art and member programs. Other dates not exhaustive; admission/member rules explicit."
       }
     },
     {
@@ -134,10 +134,10 @@
       ],
       "url": "https://sichildrensmuseum.org/calendar/",
       "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重读官方入口；本期仅收录逐项核实的活动，非全量日历。无明确本期时段或地点的项目不推测场次。",
+        "en": "Official entry reread this run; only individually verified programs included, not an exhaustive calendar. No inferred dates or locations."
       }
     },
     {
@@ -148,11 +148,11 @@
         "www.licm.org"
       ],
       "url": "https://www.licm.org/events/",
-      "status": "partial",
-      "checkedOn": "2026-11-17",
+      "status": "reviewed",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重新读取官方入口和选定本期专场；只保留已核实日期、时段及地点。费用、会员、资格和预约要求另列；非全量场馆日历。",
-        "en": "Reread official entry and selected current programs. Includes only verified dates, times and venues; fees, membership, eligibility and booking labeled. Not an exhaustive venue calendar."
+        "zh": "本轮重读官方入口；本期仅收录逐项核实的活动，非全量日历。无明确本期时段或地点的项目不推测场次。",
+        "en": "Official entry reread this run; only individually verified programs included, not an exhaustive calendar. No inferred dates or locations."
       }
     },
     {
@@ -164,10 +164,10 @@
       ],
       "url": "https://www.oldwestburygardens.org/events/",
       "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取日历及 Trees of Thanks 专场；The Barn at Orchard Hill 地图集合点未完成核对，未收录。官网显示感恩节周及周末关闭，未沿用旧开放场次。",
-        "en": "Read current calendar and Trees of Thanks detail; The Barn at Orchard Hill map meeting point needs confirmation, so excluded. Thanksgiving week/weekend closure is explicit; no old opening occurrences carried forward."
+        "zh": "本轮重读官方入口；本期仅收录逐项核实的活动，非全量日历。无明确本期时段或地点的项目不推测场次。",
+        "en": "Official entry reread this run; only individually verified programs included, not an exhaustive calendar. No inferred dates or locations."
       }
     },
     {
@@ -178,11 +178,11 @@
         "oysterbaytown.com"
       ],
       "url": "https://oysterbaytown.com/news/",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -194,11 +194,11 @@
         "hempsteadny.gov"
       ],
       "url": "https://hempsteadny.gov/calendar.aspx",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -210,11 +210,11 @@
         "www.cradleofaviation.org"
       ],
       "url": "https://www.cradleofaviation.org/plan_your_visit/event_calendar.html",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -226,11 +226,11 @@
         "nassaumuseum.org"
       ],
       "url": "https://nassaumuseum.org/programs-and-events-category/family-childrens-programs/",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -242,11 +242,11 @@
         "www.sandspointpreserveconservancy.org"
       ],
       "url": "https://www.sandspointpreserveconservancy.org/about/master-calendar/",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -258,11 +258,11 @@
         "events.nassaulibrary.org"
       ],
       "url": "https://events.nassaulibrary.org/",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -274,11 +274,11 @@
         "www.nassaucountyny.gov"
       ],
       "url": "https://www.nassaucountyny.gov/5054/Events",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -291,11 +291,11 @@
         "northhempsteadny.gov"
       ],
       "url": "https://www.northhempsteadny.gov/",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -307,11 +307,11 @@
         "www.smli.org"
       ],
       "url": "https://www.smli.org/",
-      "status": "reviewed",
-      "checkedOn": "2026-11-17",
+      "status": "limited",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮已重新读取 11/17–11/30 查询所用的官方入口；当前未收录已完整核实的专场。入口查询不等同全部活动覆盖。",
-        "en": "Reread the official entry for the Nov 17–30 review; no fully verified programs included from this entry. Entry access is not exhaustive event coverage."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -324,10 +324,10 @@
       ],
       "url": "https://cstl.org/spookyfest/",
       "status": "limited",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮专题入口及官网首页均重试返回 403，未取得可核实的本期场次。",
-        "en": "The themed entry and homepage both returned 403 on current retries; no occurrence verified for this edition."
+        "zh": "本轮重试官方入口，逐项审核尚未完成；不代表没有活动。",
+        "en": "Official entry retried this run; individual review not complete, not an absence of events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -340,10 +340,10 @@
       ],
       "url": "https://www.baldwinpl.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 10 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 10 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 12 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 12 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -356,10 +356,10 @@
       ],
       "url": "https://www.bayvillefreelibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 5 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 5 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 3 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 3 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -372,10 +372,10 @@
       ],
       "url": "https://www.bellmorelibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 5 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 5 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 8 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 8 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -386,10 +386,10 @@
       "hosts": [],
       "url": "https://www.bethpagelibrary.info/",
       "status": "limited",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重新尝试官网及日历入口，尚未完整取得本期逐日日历；不代表没有活动。",
-        "en": "Retried official home and calendar entries this run; full date-by-date calendar remains incomplete, not an absence of events."
+        "zh": "日历平台访问受限，本期未完成逐日采集；不代表没有亲子活动。",
+        "en": "Calendar access/platform limitations prevented a complete date-by-date collection; this does not mean there are no family events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -402,10 +402,10 @@
       ],
       "url": "https://www.bryantlibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 14 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 14 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 20 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 20 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -418,10 +418,10 @@
       ],
       "url": "https://www.eastmeadow.info/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 8 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 8 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 9 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 9 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -432,10 +432,10 @@
       "hosts": [],
       "url": "https://eastrockawaylibrary.org/",
       "status": "limited",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重新尝试官网及日历入口，尚未完整取得本期逐日日历；不代表没有活动。",
-        "en": "Retried official home and calendar entries this run; full date-by-date calendar remains incomplete, not an absence of events."
+        "zh": "日历平台访问受限，本期未完成逐日采集；不代表没有亲子活动。",
+        "en": "Calendar access/platform limitations prevented a complete date-by-date collection; this does not mean there are no family events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -446,10 +446,10 @@
       "hosts": [],
       "url": "https://www.ewlibrary.org/",
       "status": "limited",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重新尝试官网及日历入口，尚未完整取得本期逐日日历；不代表没有活动。",
-        "en": "Retried official home and calendar entries this run; full date-by-date calendar remains incomplete, not an absence of events."
+        "zh": "日历平台访问受限，本期未完成逐日采集；不代表没有亲子活动。",
+        "en": "Calendar access/platform limitations prevented a complete date-by-date collection; this does not mean there are no family events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -462,10 +462,10 @@
       ],
       "url": "https://www.elmontlibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 8 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 8 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 7 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 7 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -478,10 +478,10 @@
       ],
       "url": "https://www.farmingdalelibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 16 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 16 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 24 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 24 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -494,10 +494,10 @@
       ],
       "url": "https://www.floralparklibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 4 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 4 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 3 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 3 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -510,10 +510,10 @@
       ],
       "url": "https://fslibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 2 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 2 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 5 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 5 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -526,10 +526,10 @@
       ],
       "url": "https://www.freeportlibrary.info/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 4 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 4 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 4 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 4 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -542,10 +542,10 @@
       ],
       "url": "https://gardencitypl.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 13 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 13 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 12 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 12 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -558,10 +558,10 @@
       ],
       "url": "https://www.glencovelibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 7 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 7 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 11 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 11 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -574,10 +574,10 @@
       ],
       "url": "https://goldcoastlibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 9 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 9 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 11 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 11 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -590,10 +590,10 @@
       ],
       "url": "https://www.greatnecklibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 28 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 28 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 32 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 32 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -606,10 +606,10 @@
       ],
       "url": "https://www.hempsteadlibrary.info",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 1 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 1 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 4 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 4 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -622,10 +622,10 @@
       ],
       "url": "https://valleystreamlibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 7 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 7 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 6 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 6 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -638,10 +638,10 @@
       ],
       "url": "https://www.hwpl.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 15 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 15 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 12 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 12 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -654,10 +654,10 @@
       ],
       "url": "https://www.hicksvillelibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 7 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 7 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 6 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 6 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -670,10 +670,10 @@
       ],
       "url": "https://www.hillsidelibrary.info",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 6 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 6 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 9 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 9 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -686,10 +686,10 @@
       ],
       "url": "https://www.islandparklibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 8 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 8 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 10 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 10 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -702,10 +702,10 @@
       ],
       "url": "https://www.islandtreespubliclibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 3 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 3 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 4 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 4 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -719,10 +719,10 @@
       ],
       "url": "https://www.jericholibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 19 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 19 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 18 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 18 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -735,10 +735,10 @@
       ],
       "url": "https://lakeviewlibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 2 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 2 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 4 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 4 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -751,10 +751,10 @@
       ],
       "url": "https://www.levittownpl.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 4 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 4 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 8 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 8 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -767,10 +767,10 @@
       ],
       "url": "https://www.locustvalleylibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 6 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 6 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 5 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 5 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -783,10 +783,10 @@
       ],
       "url": "https://www.longbeachlibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 23 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 23 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 25 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 25 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -799,10 +799,10 @@
       ],
       "url": "https://www.lynbrooklibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 3 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 3 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 5 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 5 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -815,10 +815,10 @@
       ],
       "url": "https://www.malvernelibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 2 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 2 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 4 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 4 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -831,10 +831,10 @@
       ],
       "url": "https://www.manhassetlibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 12 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 12 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 10 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 10 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -847,10 +847,10 @@
       ],
       "url": "https://www.massapequalibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 10 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 10 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 16 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 16 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -863,10 +863,10 @@
       ],
       "url": "https://www.merricklibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 9 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 9 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 5 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 5 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -879,10 +879,10 @@
       ],
       "url": "https://www.mineolalibrary.info/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 6 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 6 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 8 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 8 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -895,10 +895,10 @@
       ],
       "url": "https://www.northbellmorelibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 12 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 12 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 21 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 21 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -911,10 +911,10 @@
       ],
       "url": "https://www.nmerricklibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 3 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 3 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 6 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 6 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -927,10 +927,10 @@
       ],
       "url": "https://www.oceansidelibrary.com/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 32 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 32 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 35 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 35 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -943,10 +943,10 @@
       ],
       "url": "https://www.oysterbaylibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 6 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 6 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 6 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 6 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -957,10 +957,10 @@
       "hosts": [],
       "url": "https://www.peninsulapublic.org/",
       "status": "limited",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重新尝试官网及日历入口，尚未完整取得本期逐日日历；不代表没有活动。",
-        "en": "Retried official home and calendar entries this run; full date-by-date calendar remains incomplete, not an absence of events."
+        "zh": "日历平台访问受限，本期未完成逐日采集；不代表没有亲子活动。",
+        "en": "Calendar access/platform limitations prevented a complete date-by-date collection; this does not mean there are no family events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -968,15 +968,13 @@
       "id": "nassau-library-plainedge",
       "name": "Plainedge Public Library",
       "kind": "library",
-      "hosts": [
-        "plainedgelibrary.libcal.com"
-      ],
+      "hosts": [],
       "url": "https://www.plainedgelibrary.org",
-      "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "status": "reviewed",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 1 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 1 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 0 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 0 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -989,10 +987,10 @@
       ],
       "url": "https://www.poblib.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 12 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 12 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 10 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 10 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1005,10 +1003,10 @@
       ],
       "url": "https://www.pwpl.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 12 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 12 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 14 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 14 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1021,10 +1019,10 @@
       ],
       "url": "https://www.rvclibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 13 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 13 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 14 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 14 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1035,10 +1033,10 @@
       "hosts": [],
       "url": "https://www.rooseveltlibrary.org/",
       "status": "limited",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重新尝试官网及日历入口，尚未完整取得本期逐日日历；不代表没有活动。",
-        "en": "Retried official home and calendar entries this run; full date-by-date calendar remains incomplete, not an absence of events."
+        "zh": "日历平台访问受限，本期未完成逐日采集；不代表没有亲子活动。",
+        "en": "Calendar access/platform limitations prevented a complete date-by-date collection; this does not mean there are no family events."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1051,10 +1049,10 @@
       ],
       "url": "https://www.seaclifflibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 6 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 6 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 6 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 6 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1067,10 +1065,10 @@
       ],
       "url": "https://www.seafordlibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 10 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 10 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 6 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 6 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1083,10 +1081,10 @@
       ],
       "url": "https://www.srpl.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 6 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 6 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 5 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 5 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1099,10 +1097,10 @@
       ],
       "url": "https://www.syossetlibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 5 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 5 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 4 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 4 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1115,10 +1113,10 @@
       ],
       "url": "https://www.uniondalelibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 21 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 21 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 21 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 21 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1131,10 +1129,10 @@
       ],
       "url": "https://www.wantaghlibrary.org/",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 16 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 16 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 22 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 22 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1147,10 +1145,10 @@
       ],
       "url": "https://www.whplibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 4 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 4 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 1 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 1 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1163,10 +1161,10 @@
       ],
       "url": "https://www.westburylibrary.org",
       "status": "scanned",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮读取 11/17–11/30 全部日期公开日历；收录 2 项，经当前详情核实场次。成人、取材料、线上、取消、异常时段和地点未确认项目排除；费用不明不视为免费。居民、借书证、系列报名和余位限制另列。",
-        "en": "Read public calendars across Nov 17–30; includes 2 activities with current occurrence details. Adult, pickup-only, virtual, canceled, anomalous-time and unresolved-location items excluded. Unspecified fees are not free; resident/card/series/availability rules labeled."
+        "zh": "已读取本期公开日历；收录 2 个活动。取消、成人／志愿服务及无明确时段项目已排除；报名关闭／满额／候补保留并按场次标注。费用不明不视作免费。详见全县采集明细。",
+        "en": "Read the public calendar for this edition; includes 2 activities. Canceled, adult/volunteer and untimed entries excluded. Closed/full/waitlist occurrences are labeled. Unspecified prices are not assumed free. See countywide audit."
       },
       "auditPath": "./data/nassau_coverage.json"
     },
@@ -1177,10 +1175,10 @@
       "hosts": [],
       "url": "https://www.willistonparklibrary.org/",
       "status": "limited",
-      "checkedOn": "2026-11-17",
+      "checkedOn": "2026-12-01",
       "note": {
-        "zh": "本轮重新尝试官网及日历入口，尚未完整取得本期逐日日历；不代表没有活动。",
-        "en": "Retried official home and calendar entries this run; full date-by-date calendar remains incomplete, not an absence of events."
+        "zh": "日历平台访问受限，本期未完成逐日采集；不代表没有亲子活动。",
+        "en": "Calendar access/platform limitations prevented a complete date-by-date collection; this does not mean there are no family events."
       },
       "auditPath": "./data/nassau_coverage.json"
     }

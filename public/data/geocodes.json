@@ -3,30 +3,6 @@
   "attribution": "US Census Bureau; © OpenStreetMap contributors (ODbL 1.0)",
   "osmCopyright": "https://www.openstreetmap.org/copyright",
   "venues": {
-    "licm": {
-      "address": "11 Davis Avenue, Garden City, NY 11530",
-      "coordinates": [
-        40.7286545,
-        -73.5987176
-      ],
-      "source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=11+Davis+Avenue%2C+Garden+City%2C+NY+11530&benchmark=Public_AR_Current&format=json",
-      "provider": "US Census Geocoder",
-      "license": "US-government-public-domain",
-      "matchedName": "11 DAVIS AVE, GARDEN CITY, NY, 11530",
-      "approximate": true
-    },
-    "owg": {
-      "address": "71 Old Westbury Road, Old Westbury, NY 11568",
-      "coordinates": [
-        40.7735108,
-        -73.6014187
-      ],
-      "source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=71+Old+Westbury+Road%2C+Old+Westbury%2C+NY+11568&benchmark=Public_AR_Current&format=json",
-      "provider": "US Census Geocoder",
-      "license": "US-government-public-domain",
-      "matchedName": "71 OLD WESTBURY RD, OLD WESTBURY, NY, 11568",
-      "approximate": true
-    },
     "nassau-145f44225433": {
       "address": "2385 Grand Ave, Baldwin, NY 11510, USA",
       "coordinates": [
@@ -229,18 +205,6 @@
       "provider": "US Census Geocoder",
       "license": "US-government-public-domain",
       "matchedName": "60 VERONA PL, VALLEY STREAM, NY, 11580",
-      "approximate": true
-    },
-    "nassau-e4c4cdd0dcf0": {
-      "address": "Village Green Park, Valley Stream, NY 11580, USA",
-      "coordinates": [
-        40.6631371,
-        -73.7063661
-      ],
-      "source": "https://www.openstreetmap.org/way/499280497",
-      "provider": "OpenStreetMap",
-      "license": "ODbL-1.0",
-      "matchedName": "Village Green Park",
       "approximate": true
     },
     "nassau-1a20211f4cb1": {
@@ -531,18 +495,6 @@
       "matchedName": "999 OLD COUNTRY RD, PLAINVIEW, NY, 11803",
       "approximate": true
     },
-    "nassau-fbab0a36689a": {
-      "address": "232 Main St, Port Washington, NY 11050, USA",
-      "coordinates": [
-        40.8311557,
-        -73.6956794
-      ],
-      "source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=232+Main+St%2C+Port+Washington%2C+NY+11050%2C+USA&benchmark=Public_AR_Current&format=json",
-      "provider": "US Census Geocoder",
-      "license": "US-government-public-domain",
-      "matchedName": "232 MAIN ST, PORT WASHINGTON, NY, 11050",
-      "approximate": true
-    },
     "nassau-2bd16a6936b0": {
       "address": "Library Dr, Port Washington, NY 11050, USA",
       "coordinates": [
@@ -553,18 +505,6 @@
       "provider": "OpenStreetMap",
       "license": "ODbL-1.0",
       "matchedName": "Port Washington Public Library, 1, Library Drive, Village of Baxter Estates, Port Washington, Town of North Hempstead, Nassau County, New York, 11050, United States",
-      "approximate": true
-    },
-    "nassau-6da1c213c4fb": {
-      "address": "Blumenfeld Family Park, Port Washington, NY 11050, USA",
-      "coordinates": [
-        40.8305679,
-        -73.695417
-      ],
-      "source": "https://www.openstreetmap.org/way/539327820",
-      "provider": "OpenStreetMap",
-      "license": "ODbL-1.0",
-      "matchedName": "Blumenfeld Family Park, Port Washington, Town of North Hempstead, Nassau County, New York, United States",
       "approximate": true
     },
     "nassau-3ca29c10107a": {
@@ -687,107 +627,13 @@
       "matchedName": "445 JEFFERSON ST, WESTBURY, NY, 11590",
       "approximate": true
     },
-    "nassau-cb9746da5020": {
-      "address": "451 Unqua Rd, Massapequa Park, NY 11762, USA",
-      "coordinates": [
-        40.6696212,
-        -73.4416178
-      ],
-      "source": "https://www.openstreetmap.org/way/788934999",
-      "provider": "OpenStreetMap",
-      "license": "ODbL-1.0",
-      "matchedName": "Marjorie R. Post Community Park",
-      "approximate": true
-    },
-    "nassau-5baa8ff28637": {
-      "address": "1500 Lido Blvd, Lido Beach, NY 11561, USA",
-      "coordinates": [
-        40.5919532,
-        -73.5954419
-      ],
-      "source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1500+Lido+Blvd%2C+Lido+Beach%2C+NY+11561%2C+USA&benchmark=Public_AR_Current&format=json",
-      "provider": "US Census Geocoder",
-      "license": "US-government-public-domain",
-      "matchedName": "1500 LIDO BLVD, LIDO BEACH, NY, 11561",
-      "approximate": true
-    },
-    "nassau-ef0802e87e4c": {
-      "address": "Charles Lindbergh Blvd, Garden City, NY 11530, USA",
-      "coordinates": [
-        40.7283473,
-        -73.5974782
-      ],
-      "source": "https://www.openstreetmap.org/node/7089432281",
-      "provider": "OpenStreetMap",
-      "license": "ODbL-1.0",
-      "matchedName": "Cradle of Aviation Museum, Hangar Road, East Garden City, Village of Garden City, Town of Hempstead, Nassau County, New York, 11530, United States",
-      "approximate": true
-    },
-    "nassau-12a3be03aff0": {
-      "address": "Museum Dr, Roslyn, NY 11576, USA",
-      "coordinates": [
-        40.8105008,
-        -73.6428521
-      ],
-      "source": "https://www.openstreetmap.org/relation/19188119",
-      "provider": "OpenStreetMap",
-      "license": "ODbL-1.0",
-      "matchedName": "Nassau County Museum of Art grounds; approximate, not Manes Center entrance",
-      "approximate": true
-    },
-    "nassau-d8005d1466a9": {
-      "address": "127 Middle Neck Rd, Sands Point, NY 11050, USA",
-      "coordinates": [
-        40.8598591,
-        -73.6932755
-      ],
-      "source": "https://www.openstreetmap.org/way/1521716073",
-      "provider": "OpenStreetMap",
-      "license": "ODbL-1.0",
-      "matchedName": "Sands Point Preserve, Village of Sands Point, Town of North Hempstead, Nassau County, New York, United States",
-      "approximate": true
-    },
-    "nassau-5901b9d95191": {
-      "address": "494 Willis Ave, Williston Park, NY 11596, USA",
-      "coordinates": [
-        40.7573879,
-        -73.6452592
-      ],
-      "source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=494+Willis+Ave%2C+Williston+Park%2C+NY+11596%2C+USA&benchmark=Public_AR_Current&format=json",
-      "provider": "US Census Geocoder",
-      "license": "US-government-public-domain",
-      "matchedName": "494 WILLIS AVE, WILLISTON PARK, NY, 11596",
-      "approximate": true
-    },
-    "sicm": {
-      "address": "1000 Richmond Terrace, Building M, Staten Island, NY 10301",
-      "coordinates": [
-        40.644743798098,
-        -74.102321811388
-      ],
-      "provider": "Official organizer-published venue",
-      "source": "https://sichildrensmuseum.org/venue/staten-island-childrens-museum/",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
     "parks-place-ddbdec4abc74": {
       "address": "Bowne Park Field House in Bowne Park Queens",
       "coordinates": [
         40.770500183105,
         -73.80729675293
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/17/tiny-tots-session-2",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-df5d401607c1": {
-      "address": "Classroom A - Small in Lost Battalion Hall Recreation Center 93-29 Queens Boulevard Queens",
-      "coordinates": [
-        40.731924128298,
-        -73.865528823918
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/10/after-school-youth-recreation",
+      "source": "https://www.nycgovparks.org/events/2026/12/01/tiny-tots-session-2",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -798,29 +644,7 @@
         40.692914780123,
         -74.00262928009
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/17/nyrr-open-run-brooklyn-bridge-park",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-8189f449238d": {
-      "address": "Le Carrousel in Bryant Park 40th Street between 5th Avenue and 6th Avenues Manhattan",
-      "coordinates": [
-        40.753299713135,
-        -73.984001159668
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/18/le-carrousel-extravaganza",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-fe0f952ac0ae": {
-      "address": "Beach 32nd Street Football Field in Rockaway Beach and Boardwalk Queens",
-      "coordinates": [
-        40.592538749639,
-        -73.763463231456
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/11/nyc-parks-girls-flag-football-festival",
+      "source": "https://www.nycgovparks.org/events/2026/12/01/nyrr-open-run-brooklyn-bridge-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -831,7 +655,7 @@
         40.873013267738,
         -73.918452858924
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-hike-northern-manhattan-parks-super-hike",
+      "source": "https://www.nycgovparks.org/events/2026/12/09/monthly-nature-exploration-hike-series",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -842,7 +666,7 @@
         40.742657289192,
         -73.849996328354
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/19/nyrr-open-run-flushing-meadows-corona-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -853,7 +677,7 @@
         40.628942896777,
         -73.895997524261
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-canarsie-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-canarsie-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -864,7 +688,7 @@
         40.813804626464844,
         -73.91180419921875
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-st-marys-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-st-marys-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -875,7 +699,7 @@
         40.869998931884766,
         -73.92109680175781
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-inwood-hill-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-inwood-hill-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -886,7 +710,7 @@
         40.779102012899,
         -73.922377586365
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-astoria-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-astoria-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -897,7 +721,7 @@
         40.67300033569336,
         -73.78669738769531
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-baisley-pond-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -908,7 +732,7 @@
         40.773001879825,
         -73.769996166229
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-crocheron-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-crocheron-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -919,40 +743,18 @@
         40.820098876953,
         -73.872398376465
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/nyrr-open-run-soundview-park",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-d088bc68d3fe": {
-      "address": "Gymnasium in Lost Battalion Hall Recreation Center 93-29 Queens Boulevard Queens",
-      "coordinates": [
-        40.731846657524,
-        -73.86563074786
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/family-time",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-soundview-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
     },
     "parks-place-f60def7f8fd4": {
-      "address": "Wave Hill Bronx Location Details: 4900 Independence Ave, Bx, NY 10471",
+      "address": "Wave Hill Bronx Location Details: 4900 Independence Ave, Bronx, NY 10471",
       "coordinates": [
         40.89870071411133,
         -73.9124984741211
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/28/family-art-project-grateful-for-trees-canvas-bags",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-c05519105015": {
-      "address": "Visitor Center - Satterlee Street and Hylan Boulevard in Conference House Park 298 Satterlee Street Staten Island",
-      "coordinates": [
-        40.502257029653,
-        -74.251725435257
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/falling-for-nature-hike",
+      "source": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -963,40 +765,7 @@
         40.891101837158,
         -73.893997192383
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/28/nature-detective-trees-mystery-adventure",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-b52618580995": {
-      "address": "Lawn Area in Bushwick Inlet Park Brooklyn",
-      "coordinates": [
-        40.722801208496,
-        -73.96199798584
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/discovery-hike-waterfront-ecosystems",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-43de141f9142": {
-      "address": "Hoyt Avenue North and 19th Street in Astoria Park Queens",
-      "coordinates": [
-        40.776557170875,
-        -73.923793792725
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/behind-the-smile-animal-adaptations-revealed",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-29038d1d950e": {
-      "address": "Prospect Avenue and Brentwood Avenue in Allison Pond Park Staten Island",
-      "coordinates": [
-        40.638315348643,
-        -74.102748195445
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/introduction-to-fly-fishing",
+      "source": "https://www.nycgovparks.org/events/2026/12/12/natures-workshop-nature-wreath-making",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1007,18 +776,7 @@
         40.84260178,
         -73.93430328
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/basketball-clinic-at-highbridge-recreation-center-ages-5-to-7",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-28487fc00751": {
-      "address": "Urban Farm in Randall's Island Park Manhattan",
-      "coordinates": [
-        40.784213892023,
-        -73.925898551941
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/fire-cider-workshop",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/basketball-clinic-at-highbridge-recreation-center-ages-5-to-7",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1029,18 +787,7 @@
         40.896972906301,
         -73.914912700653
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/hiking-club-series-sappy-trails",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-f1941036932c": {
-      "address": "Picnic House in Prospect Park West Drive and Fifth Street Brooklyn",
-      "coordinates": [
-        40.665500640869,
-        -73.971603393555
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/fall-foliage-hike",
+      "source": "https://www.nycgovparks.org/events/2026/12/13/birding-owls",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1051,18 +798,7 @@
         40.686199188232,
         -73.889801025391
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/the-secret-lives-of-insects",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-7fa16ef1a573": {
-      "address": "West 114th Street and Morningside Drive in Morningside Park Manhattan",
-      "coordinates": [
-        40.804599761963,
-        -73.959999084473
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/14/outdoor-skills-survival-101",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/birding-beginner-birding",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1073,7 +809,7 @@
         40.614960443787,
         -74.095867991448
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/wagner-college-childrens-learn-to-swim-level-2",
+      "source": "https://www.nycgovparks.org/events/2026/12/05/wagner-college-childrens-learn-to-swim-level-2",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1084,7 +820,7 @@
         40.502601623535,
         -74.251800537109
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/nyrr-open-run-conference-house-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-conference-house-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1095,7 +831,7 @@
         40.607943945573,
         -73.937465012074
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/nyrr-open-run-marine-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-marine-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1106,7 +842,7 @@
         40.730899810791016,
         -73.77400207519531
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/nyrr-open-run-cunningham-park",
+      "source": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1117,84 +853,7 @@
         40.588401794434,
         -74.139099121094
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/28/orienteering-fundamentals",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-1896748ab7b3": {
-      "address": "Gymnasium in St. John’s Recreation Center 1251 Prospect Place Brooklyn",
-      "coordinates": [
-        40.67350006,
-        -73.93479919
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/15/gobble-games-family-board-game-extravaganza",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-6cd3a566f5b5": {
-      "address": "Forest Avenue and Silver Lake Park Road in Silver Lake Park Staten Island",
-      "coordinates": [
-        40.63159291279,
-        -74.095857262611
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/discovery-hike-pond-and-freshwater-ecology",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-8db4eaa3d0e0": {
-      "address": "Brower Park Lawn in Brower Park Prospect Place & Kingston Avenue Brooklyn",
-      "coordinates": [
-        40.673487329365,
-        -73.942834436893
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/15/nature-detective-mystery-adventure",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-aa8b99cbfb19": {
-      "address": "North Picnic Area in Pelham Bay Park Bronx",
-      "coordinates": [
-        40.871167346548,
-        -73.790476083755
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/15/hiking-club-series-hidden-hunter-island",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-e2982f5b6278": {
-      "address": "Fort Greene Park Visitor Center in Fort Greene Park Brooklyn",
-      "coordinates": [
-        40.69219970703125,
-        -73.97480010986328
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/29/birding-winter-birds",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-dbf15f9147d2": {
-      "address": "Eton Place Parking Lot in Willowbrook Park Staten Island",
-      "coordinates": [
-        40.604227074067,
-        -74.159055948257
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/15/discovery-hike-urban-mammals",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-71c023491cb4": {
-      "address": "Public Restroom Building - 164th St and Lithonia Ave in Kissena Park Queens",
-      "coordinates": [
-        40.749037767722,
-        -73.803719761346
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/15/natures-workshop-bird-friendly-windows",
+      "source": "https://www.nycgovparks.org/events/2026/12/13/wondrous-winter-holiday-crafts",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1205,7 +864,7 @@
         40.837001800537,
         -73.893402099609
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/29/nature-puppet-show",
+      "source": "https://www.nycgovparks.org/events/2026/12/06/outdoor-skills-maps-and-compass-scavenger-hunt",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1216,62 +875,18 @@
         40.876733907,
         -73.878591092031
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/18/arts-culture-fun-be-bold-ballet-programming",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-077f6150e9cb": {
-      "address": "Oak Ridge in Forest Park Queens",
-      "coordinates": [
-        40.697621504081,
-        -73.85307598114
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/17/winter-lanterns-20261",
+      "source": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
     },
     "parks-place-09e7a8962816": {
-      "address": "Thomas Jefferson Recreation Center in Thomas Jefferson Recreation Center 2180 First Avenue, New York, NY Manhattan",
+      "address": "Multi-Use Room in Thomas Jefferson Recreation Center 2180 First Avenue Manhattan",
       "coordinates": [
-        40.79349899291992,
-        -73.93669891357422
+        40.79349899,
+        -73.93669891
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/turkey-trot-5k",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-63892096fc04": {
-      "address": "Seth Low Playground in Seth Low Playground/ Bealin Square Brooklyn",
-      "coordinates": [
-        40.608200073242,
-        -73.986503601074
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/nature-scavenger-hunt",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-2ca4270acd73": {
-      "address": "Orchard Beach Pavilion in Pelham Bay Park Bronx",
-      "coordinates": [
-        40.8661994934082,
-        -73.7947998046875
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/birding-owls",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-c27f6fbf1794": {
-      "address": "The Overlook in Forest Park Queens",
-      "coordinates": [
-        40.710895558585,
-        -73.835624933243
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/forest-park-super-hike",
+      "source": "https://www.nycgovparks.org/events/2026/12/10/ugly-sweater-decorating-party",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1282,40 +897,7 @@
         40.675882000605,
         -73.78319811821
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/beginner-fishing",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-813adbfe8d93": {
-      "address": "Entrance - Mt. Eden Parkway and Morris Avenue in Claremont Park Bronx",
-      "coordinates": [
-        40.842700958252,
-        -73.90950012207
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/living-with-urban-coyotes",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-03ecfd589af9": {
-      "address": "West 81st Street and Central Park West in Central Park Manhattan",
-      "coordinates": [
-        40.781804280189,
-        -73.971595048905
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/falling-for-nature-hike",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-c1d1814ceb17": {
-      "address": "Lawn Area - Monitor Street and Driggs Avenue in Msgr. McGolrick Park Driggs Ave and Monitor Street Brooklyn",
-      "coordinates": [
-        40.723712045724,
-        -73.942661046981
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/21/historic-new-york-greenpoint-neighborhood-history",
+      "source": "https://www.nycgovparks.org/events/2026/12/06/birding-winter-waterfowl",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1326,7 +908,7 @@
         40.530857179196,
         -74.177863717079
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/28/outdoor-skills-fire-building",
+      "source": "https://www.nycgovparks.org/events/2026/12/12/natures-workshop-nature-wreath-making1",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1337,29 +919,7 @@
         40.640098571777,
         -74.032402038574
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/magnetic-archery",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-0f9718c20629": {
-      "address": "Arthur Kill Road and Brookfield Avenue in Brookfield Park Staten Island",
-      "coordinates": [
-        40.561667478494,
-        -74.15999635582
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/nature-sketching",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-3478552d58a3": {
-      "address": "Entrance - 34th Avenue between 77th and 78th Streets in Travers Park Queens",
-      "coordinates": [
-        40.753513336182,
-        -73.889167785645
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/outdoor-skills-knot-tying",
+      "source": "https://www.nycgovparks.org/events/2026/12/13/magnetic-archery",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1370,29 +930,7 @@
         40.730712281998,
         -73.774853669312
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/29/unplugged-nature-exploration-hike",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-d6d60a00a18c": {
-      "address": "Seaman Avenue and Isham Street in Inwood Hill Park Manhattan",
-      "coordinates": [
-        40.869701385498,
-        -73.920600891113
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/native-american-heritage-month-walking-lenapehoking",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-6d891adaa650": {
-      "address": "Orchard Beach Nature Center in Pelham Bay Park Bronx",
-      "coordinates": [
-        40.870487367202,
-        -73.786619067192
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/seal-exploration",
+      "source": "https://www.nycgovparks.org/events/2026/12/12/geology-queens-rocks",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1403,30 +941,8 @@
         40.651412963867,
         -73.971786499023
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/22/freedom-seekers-stories-by-the-fire",
+      "source": "https://www.nycgovparks.org/events/2026/12/06/doggie-day-hike",
       "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "nypl-francis-martin": {
-      "address": "2150 University Avenue, Bronx, NY 10453",
-      "coordinates": [
-        40.8574,
-        -73.9095
-      ],
-      "source": "https://www.nypl.org/locations/francis-martin",
-      "provider": "NYPL published location",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "nypl-115th-street": {
-      "address": "203 West 115th Street, New York, NY 10026",
-      "coordinates": [
-        40.8028,
-        -73.9532
-      ],
-      "source": "https://www.nypl.org/locations/115th-street",
-      "provider": "NYPL published location",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
     },
@@ -1439,97 +955,6 @@
       "source": "https://www.nypl.org/locations/west-new-brighton",
       "provider": "NYPL published location",
       "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "nypl-tremont": {
-      "address": "1866 Washington Avenue, Bronx, NY 10457",
-      "coordinates": [
-        40.8461,
-        -73.8984
-      ],
-      "source": "https://www.nypl.org/locations/tremont",
-      "provider": "NYPL published location",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "nypl-todt-hill-westerleigh": {
-      "address": "2550 Victory Boulevard, Staten Island, NY 10314",
-      "coordinates": [
-        40.6098,
-        -74.148
-      ],
-      "source": "https://www.nypl.org/locations/todt-hill-westerleigh",
-      "provider": "NYPL published location",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "nypl-bronx-library-center": {
-      "address": "310 East Kingsbridge Road, Bronx, NY 10458",
-      "coordinates": [
-        40.8634,
-        -73.8944
-      ],
-      "source": "https://www.nypl.org/locations/bronx-library-center",
-      "provider": "NYPL published location",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "nypl-new-amsterdam": {
-      "address": "9 Murray Street, New York, NY 10007",
-      "coordinates": [
-        40.7134,
-        -74.0078
-      ],
-      "source": "https://www.nypl.org/locations/new-amsterdam",
-      "provider": "NYPL published location",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "nypl-throgs-neck": {
-      "address": "3025 Cross Bronx Expressway, Bronx, NY 10465",
-      "coordinates": [
-        40.8219,
-        -73.8188
-      ],
-      "source": "https://www.nypl.org/locations/throgs-neck",
-      "provider": "NYPL published location",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "bpl-macon": {
-      "address": "361 Lewis Ave, Brooklyn, NY 11233",
-      "coordinates": [
-        40.683173543349,
-        -73.935013681121
-      ],
-      "source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=361+Lewis+Ave%2C+Brooklyn%2C+NY+11233&benchmark=Public_AR_Current&format=json",
-      "provider": "US Census Geocoder",
-      "license": "US-government-public-domain",
-      "matchedName": "361 LEWIS AVE, BROOKLYN, NY, 11233",
-      "approximate": true
-    },
-    "bpl-bay-ridge": {
-      "address": "7223 Ridge Blvd, Brooklyn, NY 11209",
-      "coordinates": [
-        40.633953322633,
-        -74.029636239794
-      ],
-      "source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7223+Ridge+Blvd%2C+Brooklyn%2C+NY+11209&benchmark=Public_AR_Current&format=json",
-      "provider": "US Census Geocoder",
-      "license": "US-government-public-domain",
-      "matchedName": "7223 RIDGE BLVD, BROOKLYN, NY, 11209",
-      "approximate": true
-    },
-    "bpl-kensington": {
-      "address": "4207 18th Avenue, Brooklyn, NY 11218",
-      "coordinates": [
-        40.63145060878,
-        -73.975535060631
-      ],
-      "source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4207+18th+Avenue%2C+Brooklyn%2C+NY+11218&benchmark=Public_AR_Current&format=json",
-      "provider": "US Census Geocoder",
-      "license": "US-government-public-domain",
-      "matchedName": "4207 18TH AVE, BROOKLYN, NY, 11218",
       "approximate": true
     },
     "nassau-043802faf30a": {
@@ -1554,17 +979,6 @@
       "license": "ODbL-1.0",
       "approximate": true
     },
-    "nassau-096b59677a2d": {
-      "address": "1060 Hicksville Rd, Massapequa, NY 11758",
-      "coordinates": [
-        40.7088803,
-        -73.4823144
-      ],
-      "source": "https://www.openstreetmap.org/way/568636100",
-      "provider": "OpenStreetMap",
-      "license": "ODbL-1.0",
-      "approximate": true
-    },
     "bcm": {
       "address": "145 Brooklyn Avenue, Brooklyn, NY 11213",
       "coordinates": [
@@ -1583,29 +997,7 @@
         40.742768103299,
         -73.741125994751
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-hike-the-alley-giant",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-44359d2940b5": {
-      "address": "Nevada Avenue Parking Lot in High Rock Park 200 Nevada Avenue Staten Island",
-      "coordinates": [
-        40.584556817034,
-        -74.124981164932
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-hike1",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-71e127d21553": {
-      "address": "Audubon Center at the Boathouse in Prospect Park Brooklyn",
-      "coordinates": [
-        40.660701751709,
-        -73.965400695801
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/27/postthanksgiving-day-super-hike",
+      "source": "https://www.nycgovparks.org/events/2026/12/13/winter-tree-id",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1616,62 +1008,7 @@
         40.851662354341,
         -73.82469034195
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/28/hibernation-hike",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-3c53b3b7a88a": {
-      "address": "Springfield Blvd and 146th Avenue Entrance in Springfield Park Queens",
-      "coordinates": [
-        40.66195851445,
-        -73.760631084442
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/28/hidden-gems-of-queens-springfield-park",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-af3cf158c2d9": {
-      "address": "Entrance - Center Boulevard and Borden Avenue in Hunter's Point South Park Queens",
-      "coordinates": [
-        40.742330395962,
-        -73.960050106049
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/28/gather-around-the-campfire",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-b1fdc560c366": {
-      "address": "Salt Marsh Nature Center in Marine Park 3301 Avenue U Brooklyn",
-      "coordinates": [
-        40.604108850803,
-        -73.930557247851
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/28/natures-workshop-hand-weaving-and-crocheting",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-7fe61bce031d": {
-      "address": "Pelham and Split Rock Golf Course 870 Shore Road Bronx",
-      "coordinates": [
-        40.8719846,
-        -73.8096076
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/29/hiking-club-series-split-rock",
-      "provider": "NYC Parks published meeting point",
-      "license": "publicly-published-factual-coordinates",
-      "approximate": true
-    },
-    "parks-place-259bfa42c88d": {
-      "address": "Richmond Terrace Park Richmond Terrace and Van Pelt Street Staten Island",
-      "coordinates": [
-        40.6368127,
-        -74.1547768
-      ],
-      "source": "https://www.nycgovparks.org/events/2026/11/29/exploring-nature-through-poetry",
+      "source": "https://www.nycgovparks.org/events/2026/12/13/astronomy-geminids-meteor-shower1",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
@@ -1682,31 +1019,262 @@
         40.591621674408,
         -73.775136205089
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/29/discovery-hike-marine-mammals",
+      "source": "https://www.nycgovparks.org/events/2026/12/13/astronomy-geminids-meteor-shower",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
     },
-    "parks-place-ef5cf60764a0": {
-      "address": "Entrance - Bartow Avenue and Eugene Street in Long Pond Park Staten Island",
+    "parks-place-9890c01529f5": {
+      "address": "Williamsbridge Oval Recreation Center in Williamsbridge Oval Recreation Center 3225 Reservoir Oval East Bronx",
       "coordinates": [
-        40.509570383989,
-        -74.228114018133
+        40.876681697974,
+        -73.878545492887
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/29/fantastic-fungi-mushroom-id-hike",
+      "source": "https://www.nycgovparks.org/events/2026/12/02/paint-and-sip",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
       "approximate": true
     },
-    "parks-place-c07d3204bc19": {
-      "address": "Gravesend Cemetery Brooklyn",
+    "parks-place-708bc0a6a665": {
+      "address": "Gymnasium (Full) in Kwame Ture Recreation Center 1527 Jesup Avenue Bronx",
       "coordinates": [
-        40.595238222015,
-        -73.974154889584
+        40.844153750601,
+        -73.918963908717
       ],
-      "source": "https://www.nycgovparks.org/events/2026/11/29/historic-new-york-gravesend",
+      "source": "https://www.nycgovparks.org/events/2026/12/10/hot-cocoa-grinch",
       "provider": "NYC Parks published meeting point",
       "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-545d542d18cd": {
+      "address": "Driggs Avenue and Lorimer Street in McCarren Park Brooklyn",
+      "coordinates": [
+        40.721644524107,
+        -73.950618505478
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/13/outdoor-skills-winter-wilderness-survival",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-73d42efafd4b": {
+      "address": "Suydam Street & Irving Avenue in Maria Hernandez Park Brooklyn",
+      "coordinates": [
+        40.703493982314,
+        -73.922447353601
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/05/natures-workshop-natural-dyes",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-e51957c76584": {
+      "address": "West 122nd Street and Mt Morris Park West in Marcus Garvey Park West 122nd Street and Mt Morris Park West Manhattan",
+      "coordinates": [
+        40.805085953885,
+        -73.945295929909
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/05/historic-new-york-marcus-garvey-highlights",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-333ed4151347": {
+      "address": "Old Mill Road and Richmond Hill Road in LaTourette Park & Golf Course Staten Island",
+      "coordinates": [
+        40.573267,
+        -74.1469027
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/05/metaverse-scavenger-hunt",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-edaf36c087a6": {
+      "address": "125th Street and Marginal Street in West Harlem Piers Manhattan",
+      "coordinates": [
+        40.8188362121582,
+        -73.9609146118164
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/05/summer-on-the-hudson-holiday-on-the-hudson",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-6a6364f2a2a4": {
+      "address": "The Conference House in Conference House Park 7455 Hylan Blvd, Staten Island NY 10307 Staten Island",
+      "coordinates": [
+        40.503074466699,
+        -74.253231048584
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/06/conference-house-colonial-christmas",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-0f432e1ea737": {
+      "address": "Entrance - 85th Street and Central Park West in Central Park Manhattan",
+      "coordinates": [
+        40.784599304199,
+        -73.969703674316
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/13/winter-tree-id-the-pinetum",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-fcb5867df161": {
+      "address": "Playground in Brower Park Brooklyn",
+      "coordinates": [
+        40.673477834798,
+        -73.943636417389
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/06/discovery-hike-winter-wildlife",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-826c58ea3c37": {
+      "address": "Arden Woods Parking Lot Arden Ave and Forest Green Staten Island",
+      "coordinates": [
+        40.556557530219,
+        -74.194634762566
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/06/winter-woods-in-nature-exploration-hike",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-5c2c2b5c4d92": {
+      "address": "Salt Marsh Nature Center in Marine Park East 33rd Street and Avenue U Brooklyn",
+      "coordinates": [
+        40.604698181152344,
+        -73.92980194091797
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/06/festival-of-lights-chanukah",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-d6d5b844e08f": {
+      "address": "Bayside Historical Society in Fort Totten Park 208 Totten Ave, Bayside, NY 11359 Queens",
+      "coordinates": [
+        40.792235644025,
+        -73.77775144577
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/06/family-holiday-celebration-at-the-castle-in-fort-totten",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-82a695ac1821": {
+      "address": "Great Lawn in Astoria Park Queens",
+      "coordinates": [
+        40.780456603795,
+        -73.920742988586
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/06/holiday-festival-tree-lighting-celebration",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-aec7645e7622": {
+      "address": "Game Room in Williamsbridge Oval Recreation Center 3225 Reservoir Oval East Bronx",
+      "coordinates": [
+        40.87659194413,
+        -73.878460334341
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/11/winter-wonderland",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-c8b0af7e7975": {
+      "address": "Entrance - East 88th Street and Seaview Avenue in Canarsie Park Brooklyn",
+      "coordinates": [
+        40.629534964507,
+        -73.89602971077
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/12/birding-winter-waterfowl",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-fe8ed84eabd3": {
+      "address": "Grand Army Plaza Arch in Grand Army Plaza Brooklyn",
+      "coordinates": [
+        40.67290115356445,
+        -73.96980285644531
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/12/natures-workshop-nature-puppet-making-and-puppet-show",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-80b888398453": {
+      "address": "Broadway and Mosholu Avenue in Van Cortlandt Park Bronx",
+      "coordinates": [
+        40.904354897546,
+        -73.896311758266
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/12/hiking-club-series-cass-gallagher-trail",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-b7f781826a71": {
+      "address": "Roy Wilkins Park - Entrance in Roy Wilkins Recreation Center 177th Street and Baisley Boulevard Queens",
+      "coordinates": [
+        40.686298370361,
+        -73.768898010254
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/12/outdoor-skills-firemaking",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-5f93ea339ed2": {
+      "address": "135th Street and St. Nicholas Avenue in St. Nicholas Park Manhattan",
+      "coordinates": [
+        40.817173179418,
+        -73.94814991951
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/12/winter-tree-id",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "parks-place-7f85b8df0254": {
+      "address": "Potter Avenue and Royal Oak Road in Clove Lakes Park Staten Island",
+      "coordinates": [
+        40.617490003301,
+        -74.114520528064
+      ],
+      "source": "https://www.nycgovparks.org/events/2026/12/13/gather-around-the-winter-campfire",
+      "provider": "NYC Parks published meeting point",
+      "license": "publicly-published-factual-coordinates",
+      "approximate": true
+    },
+    "bpl-central": {
+      "address": "10 Grand Army Plaza, Brooklyn, NY 11238",
+      "coordinates": [
+        40.674519502327,
+        -73.970479332896
+      ],
+      "provider": "US Census Geocoder",
+      "source": "https://geocoding.geo.census.gov/geocoder/",
+      "license": "US-government-public-domain",
+      "approximate": true
+    },
+    "bpl-red-hook": {
+      "address": "362 Van Brunt Street, Brooklyn, NY 11231",
+      "coordinates": [
+        40.677602593333,
+        -74.012709921694
+      ],
+      "provider": "US Census Geocoder",
+      "source": "https://geocoding.geo.census.gov/geocoder/",
+      "license": "US-government-public-domain",
       "approximate": true
     }
   }
