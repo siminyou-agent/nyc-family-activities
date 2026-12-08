@@ -1,153 +1,286 @@
 {
   "schemaVersion": 1,
-  "verifiedOn": "2026-12-01",
+  "verifiedOn": "2026-12-08",
   "range": {
-    "start": "2026-12-01",
-    "end": "2026-12-14"
+    "start": "2026-12-08",
+    "end": "2026-12-21"
   },
   "allCalendar": {
     "pages": 12,
-    "reportedOccurrences": 580,
-    "parsedUniqueOccurrences": 580
+    "reportedOccurrences": 569,
+    "parsedUniqueOccurrences": 569
   },
+  "checkedOn": "2026-12-08",
   "audits": [
     {
-      "url": "https://www.nycgovparks.org/events/f2026-12-01/t2026-12-14",
-      "total": 580,
+      "url": "https://www.nycgovparks.org/events/f2026-12-08/t2026-12-21",
+      "total": 569,
       "pagesExpected": 12,
       "pagesReceived": 12,
-      "rows": 580,
+      "rows": 569,
       "complete": true,
-      "missingFromAll": []
+      "missingFromAll": [],
+      "rawDistinctRangeRows": 560,
+      "rawMissingFromRange": [],
+      "reconciliation": "Same-time ordering overlaps at page boundaries; union of all 12 range pages, all 14 single-day calendars (including both Saturday p2 pages), and five complete related categories."
     },
     {
-      "url": "https://www.nycgovparks.org/events/kids/f2026-12-01/t2026-12-14",
-      "total": 38,
+      "url": "https://www.nycgovparks.org/events/kids/f2026-12-08/t2026-12-21",
+      "total": 35,
       "pagesExpected": 1,
       "pagesReceived": 1,
-      "rows": 38,
+      "rows": 35,
       "complete": true,
-      "missingFromAll": []
+      "missingFromAll": [],
+      "rawDistinctRangeRows": 35,
+      "rawMissingFromRange": []
     },
     {
-      "url": "https://www.nycgovparks.org/events/urbanparkrangers/f2026-12-01/t2026-12-14",
+      "url": "https://www.nycgovparks.org/events/urbanparkrangers/f2026-12-08/t2026-12-21",
+      "total": 37,
+      "pagesExpected": 1,
+      "pagesReceived": 1,
+      "rows": 37,
+      "complete": true,
+      "missingFromAll": [],
+      "rawDistinctRangeRows": 37,
+      "rawMissingFromRange": [
+        "https://www.nycgovparks.org/events/2026/12/12/geology-queens-rocks",
+        "https://www.nycgovparks.org/events/2026/12/12/hiking-club-series-cass-gallagher-trail",
+        "https://www.nycgovparks.org/events/2026/12/13/gather-around-the-winter-campfire",
+        "https://www.nycgovparks.org/events/2026/12/19/birding-winter-birds"
+      ]
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/nature/f2026-12-08/t2026-12-21",
+      "total": 50,
+      "pagesExpected": 1,
+      "pagesReceived": 1,
+      "rows": 50,
+      "complete": true,
+      "missingFromAll": [],
+      "rawDistinctRangeRows": 50,
+      "rawMissingFromRange": [
+        "https://www.nycgovparks.org/events/2026/12/12/geology-queens-rocks",
+        "https://www.nycgovparks.org/events/2026/12/13/gather-around-the-winter-campfire",
+        "https://www.nycgovparks.org/events/2026/12/19/birding-winter-birds"
+      ]
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/arts-and-crafts/f2026-12-08/t2026-12-21",
       "total": 36,
       "pagesExpected": 1,
       "pagesReceived": 1,
       "rows": 36,
       "complete": true,
-      "missingFromAll": []
+      "missingFromAll": [],
+      "rawDistinctRangeRows": 36,
+      "rawMissingFromRange": []
     },
     {
-      "url": "https://www.nycgovparks.org/events/nature/f2026-12-01/t2026-12-14",
-      "total": 48,
+      "url": "https://www.nycgovparks.org/events/festivals/f2026-12-08/t2026-12-21",
+      "total": 4,
       "pagesExpected": 1,
       "pagesReceived": 1,
-      "rows": 48,
+      "rows": 4,
       "complete": true,
-      "missingFromAll": []
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/arts-and-crafts/f2026-12-01/t2026-12-14",
-      "total": 32,
-      "pagesExpected": 1,
-      "pagesReceived": 1,
-      "rows": 32,
-      "complete": true,
-      "missingFromAll": []
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/fall-festivals/f2026-12-01/t2026-12-14",
-      "total": 0,
-      "pagesExpected": 1,
-      "pagesReceived": 1,
-      "rows": 0,
-      "complete": true,
-      "missingFromAll": []
+      "missingFromAll": [],
+      "rawDistinctRangeRows": 4,
+      "rawMissingFromRange": []
     }
   ],
-  "candidateOccurrences": 112,
-  "candidateGroups": 78,
-  "detailsVerified": 112,
-  "includedActivities": 65,
-  "includedSessions": 91,
+  "failures": [],
+  "dailyCrosscheck": [
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-08/t2026-12-08",
+      "total": 38,
+      "pageCount": 1,
+      "rows": 38
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-09/t2026-12-09",
+      "total": 37,
+      "pageCount": 1,
+      "rows": 37
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-10/t2026-12-10",
+      "total": 46,
+      "pageCount": 1,
+      "rows": 46
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-11/t2026-12-11",
+      "total": 35,
+      "pageCount": 1,
+      "rows": 35
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-12/t2026-12-12",
+      "total": 79,
+      "pageCount": 2,
+      "rows": 50
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-13/t2026-12-13",
+      "total": 34,
+      "pageCount": 1,
+      "rows": 34
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-14/t2026-12-14",
+      "total": 28,
+      "pageCount": 1,
+      "rows": 28
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-15/t2026-12-15",
+      "total": 37,
+      "pageCount": 1,
+      "rows": 37
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-16/t2026-12-16",
+      "total": 32,
+      "pageCount": 1,
+      "rows": 32
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-17/t2026-12-17",
+      "total": 48,
+      "pageCount": 1,
+      "rows": 48
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-18/t2026-12-18",
+      "total": 29,
+      "pageCount": 1,
+      "rows": 29
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-19/t2026-12-19",
+      "total": 69,
+      "pageCount": 2,
+      "rows": 50
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-20/t2026-12-20",
+      "total": 34,
+      "pageCount": 1,
+      "rows": 34
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-21/t2026-12-21",
+      "total": 23,
+      "pageCount": 1,
+      "rows": 23
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-12/t2026-12-12/p2",
+      "total": 79,
+      "pageCount": 2,
+      "rows": 29
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/f2026-12-19/t2026-12-19/p2",
+      "total": 69,
+      "pageCount": 2,
+      "rows": 19
+    }
+  ],
+  "totalRows": 569,
+  "distinctMainRows": 560,
+  "reconciledUnique": 569,
+  "reconciliation": "Same-time ordering overlaps at page boundaries; union of all 12 range pages, all 14 single-day calendars (including both Saturday p2 pages), and five complete related categories.",
+  "reconciled": true,
+  "candidateOccurrences": 115,
+  "candidateGroups": 83,
+  "detailsVerified": 115,
+  "includedActivities": 69,
+  "includedSessions": 93,
   "excluded": [
     {
-      "title": "CANCELED: Hart Island World AIDS Day (South Island)",
-      "url": "https://www.nycgovparks.org/events/2026/12/01/hart-island-world-aids-day-south-island",
-      "reason": "Canceled official event",
-      "occurrences": 1
-    },
-    {
       "title": "Retro Strength Circuit Training",
-      "url": "https://www.nycgovparks.org/events/2026/12/01/retro-strength-circuit-training",
-      "reason": "Adults-only fitness class",
+      "url": "https://www.nycgovparks.org/events/2026/12/08/retro-strength-circuit-training",
+      "reason": "Adults-only strength class",
       "occurrences": 2
     },
     {
-      "title": "Nature Book Club",
-      "url": "https://www.nycgovparks.org/events/2026/12/02/nature-book-club",
-      "reason": "Adult book discussion; no child program confirmed",
-      "occurrences": 1
-    },
-    {
-      "title": "Staten Island Shockwaves Swim Team",
-      "url": "https://www.nycgovparks.org/events/2026/12/04/staten-island-shockwaves-swim-team",
-      "reason": "Returning swim-team members only",
-      "occurrences": 6
-    },
-    {
-      "title": "NYRR Open Run: Highland Park",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-highland-park",
-      "reason": "Elton Street heading conflicts with Cleveland Street directions",
-      "occurrences": 2
-    },
-    {
-      "title": "NYRR Open Run: Shore Road Park",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-shore-road-park",
-      "reason": "Shore Road heading conflicts with Cleveland Street directions",
-      "occurrences": 2
-    },
-    {
-      "title": "Show Franz Sigel Park Your Love Stewardship Event, with Special Guests Horse Dutch & Dakota from the Bronx Mounted Unit",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/show-franz-sigel-park-your-love-stewardship-event-with-speci",
-      "reason": "Park stewardship rather than dedicated child outing",
-      "occurrences": 1
-    },
-    {
-      "title": "CANCELLED: Conference House Colonial Christmas",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/conference-house-colonial-christmas1",
-      "reason": "Canceled official event",
-      "occurrences": 1
-    },
-    {
-      "title": "Workshop for Volunteers–Let’s Get Outside: Engaging Youth in Park Stewardship",
-      "url": "https://www.nycgovparks.org/events/2026/12/09/workshop-for-volunteerslets-get-outside-engaging-youth-in-pa",
-      "reason": "Adult volunteer training workshop",
-      "occurrences": 1
-    },
-    {
-      "title": "It's My Park at Brookville Park",
-      "url": "https://www.nycgovparks.org/events/2026/12/12/its-my-park-at-brookville-park1",
-      "reason": "Playground meeting point conflicts with published park coordinate",
-      "occurrences": 1
-    },
-    {
-      "title": "It's My Park at Forest Park",
-      "url": "https://www.nycgovparks.org/events/2026/12/13/its-my-park-at-forest-park",
-      "reason": "No confirmed location",
-      "occurrences": 1
-    },
-    {
-      "title": "Show Rev. Wendell Foster Park Your Love Stewardship Event, with Special Guests Horses Dutch & Dakota",
+      "title": "Rev. Wendell Foster Park , with Special Guests Horses Dutch & Dakota",
       "url": "https://www.nycgovparks.org/events/2026/12/13/volunteer-stewardship-event-with-special-guests-horses-dutch",
-      "reason": "No confirmed location",
+      "reason": "Stewardship outing; not dedicated child program",
+      "occurrences": 1
+    },
+    {
+      "title": "2027 Vision Board Party",
+      "url": "https://www.nycgovparks.org/events/2026/12/17/2027-vision-board-party",
+      "reason": "Vision board class; child suitability not confirmed",
+      "occurrences": 1
+    },
+    {
+      "title": "Hip Hop Christmas at Bean Morris Garden",
+      "url": "https://www.nycgovparks.org/events/2026/12/18/hip-hop-christmas-at-bean-morris-garden",
+      "reason": "Teen giveaway without confirmed activity",
+      "occurrences": 1
+    },
+    {
+      "title": "Show Mill Pond Park Your Love Stewardship Event, with Special Guests Urban Park Rangers",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/show-mill-pond-park-your-love-stewardship-event-with-special",
+      "reason": "Missing verified meeting location",
       "occurrences": 1
     },
     {
       "title": "Nature Book Club",
       "url": "https://www.nycgovparks.org/events/2026/12/13/nature-book-club",
-      "reason": "Adult book club; child suitability unconfirmed",
+      "reason": "Adult nature book discussion",
+      "occurrences": 1
+    },
+    {
+      "title": "CANCELED: Hart Island Tour (North Island)",
+      "url": "https://www.nycgovparks.org/events/2026/12/15/hart-island-tour-north-island",
+      "reason": "Canceled",
+      "occurrences": 1
+    },
+    {
+      "title": "Senior Community Day",
+      "url": "https://www.nycgovparks.org/events/2026/12/16/senior-community-day",
+      "reason": "Senior program",
+      "occurrences": 1
+    },
+    {
+      "title": "Workshop for Volunteers–Let’s Get Outside: Engaging Youth in Park Stewardship",
+      "url": "https://www.nycgovparks.org/events/2026/12/09/workshop-for-volunteerslets-get-outside-engaging-youth-in-pa",
+      "reason": "Adult volunteer training",
+      "occurrences": 1
+    },
+    {
+      "title": "Staten Island Shockwaves Swim Team",
+      "url": "https://www.nycgovparks.org/events/2026/12/11/staten-island-shockwaves-swim-team",
+      "reason": "Returning swim-team members only",
+      "occurrences": 6
+    },
+    {
+      "title": "NYRR Open Run: Shore Road Park",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-shore-road-park",
+      "reason": "Shore Road heading contradicts Cleveland Street directions",
+      "occurrences": 2
+    },
+    {
+      "title": "NYRR Open Run: Highland Park",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-highland-park",
+      "reason": "Elton Street heading contradicts Cleveland Street directions",
+      "occurrences": 2
+    },
+    {
+      "title": "It's My Park at Brookville Park",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/its-my-park-at-brookville-park1",
+      "reason": "Duplicate Brookville festival with park-centroid location conflict; correct playground occurrence used",
+      "occurrences": 1
+    },
+    {
+      "title": "It's My Park at Forest Park",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/its-my-park-at-forest-park",
+      "reason": "Stewardship program; no dedicated child activity confirmed",
       "occurrences": 1
     }
   ],
@@ -155,232 +288,27 @@
   "included": [
     {
       "id": "parks-c5ba5a51635d",
-      "url": "https://www.nycgovparks.org/events/2026/12/01/tiny-tots-session-1",
+      "url": "https://www.nycgovparks.org/events/2026/12/08/tiny-tots-session-1",
       "sessions": 4
     },
     {
       "id": "parks-7b7ae395b2f3",
-      "url": "https://www.nycgovparks.org/events/2026/12/01/tiny-tots-session-2",
+      "url": "https://www.nycgovparks.org/events/2026/12/08/tiny-tots-session-2",
       "sessions": 4
     },
     {
       "id": "parks-aa3764d1b731",
-      "url": "https://www.nycgovparks.org/events/2026/12/01/nyrr-open-run-brooklyn-bridge-park",
+      "url": "https://www.nycgovparks.org/events/2026/12/08/nyrr-open-run-brooklyn-bridge-park",
       "sessions": 2
     },
     {
       "id": "parks-3dffb338a172",
-      "url": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
-      "sessions": 4
-    },
-    {
-      "id": "parks-7b5a94a277ee",
-      "url": "https://www.nycgovparks.org/events/2026/12/02/paint-and-sip",
-      "sessions": 1
-    },
-    {
-      "id": "parks-e42980894855",
-      "url": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-6e8214a263fd",
-      "url": "https://www.nycgovparks.org/events/2026/12/04/holiday-parks-clash",
-      "sessions": 1
-    },
-    {
-      "id": "parks-a743c4866b36",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-canarsie-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-fdc22f0d10db",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-inwood-hill-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-153e15c74ebf",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-st-marys-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-19a923bb21bb",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-astoria-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-13f6e142ace6",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-crocheron-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-cb204d248864",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-soundview-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-2fe8b56d9360",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-0143c128efec",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/family-art-project-weathering-a-storm",
-      "sessions": 2
-    },
-    {
-      "id": "parks-3d5fe6368a10",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
-      "sessions": 1
-    },
-    {
-      "id": "parks-e1ca959d809b",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/nature-open-mic",
-      "sessions": 1
-    },
-    {
-      "id": "parks-81b8eb48dc06",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/gather-around-the-campfire",
-      "sessions": 1
-    },
-    {
-      "id": "parks-0c3513331df8",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/birding-all-about-crows",
-      "sessions": 1
-    },
-    {
-      "id": "parks-98c7559cc805",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/basketball-clinic-at-highbridge-recreation-center-ages-5-to-7",
-      "sessions": 2
-    },
-    {
-      "id": "parks-8bdfb8487a13",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/winter-tree-id",
-      "sessions": 1
-    },
-    {
-      "id": "parks-75a278092593",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/birding-beginner-birding",
-      "sessions": 1
-    },
-    {
-      "id": "parks-7464b8a04607",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/natures-workshop-natural-dyes",
-      "sessions": 1
-    },
-    {
-      "id": "parks-0dd8970a089a",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/gather-around-the-campfire1",
-      "sessions": 1
-    },
-    {
-      "id": "parks-1d2b789551fb",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/historic-new-york-marcus-garvey-highlights",
-      "sessions": 1
-    },
-    {
-      "id": "parks-cf1aaf6f3da9",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/metaverse-scavenger-hunt",
-      "sessions": 1
-    },
-    {
-      "id": "parks-5fd03a6f8c73",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/summer-on-the-hudson-holiday-on-the-hudson",
-      "sessions": 1
-    },
-    {
-      "id": "parks-03588bde9c30",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/wagner-college-childrens-learn-to-swim-level-1",
-      "sessions": 2
-    },
-    {
-      "id": "parks-5b186168fe83",
-      "url": "https://www.nycgovparks.org/events/2026/12/05/wagner-college-childrens-learn-to-swim-level-2",
-      "sessions": 2
-    },
-    {
-      "id": "parks-642bcb08e81f",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-marine-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-ecbbd8d9a77a",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-310cbfd84919",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-conference-house-park",
-      "sessions": 2
-    },
-    {
-      "id": "parks-ac3a1e356f37",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/doggie-day-hike",
-      "sessions": 1
-    },
-    {
-      "id": "parks-e41d7b8ad412",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/birding-owls-and-owl-pellet-discovery",
-      "sessions": 1
-    },
-    {
-      "id": "parks-f304405966c3",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/birding-winter-waterfowl",
-      "sessions": 1
-    },
-    {
-      "id": "parks-1645cc4ef21e",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/conference-house-colonial-christmas",
-      "sessions": 1
-    },
-    {
-      "id": "parks-67f7d03070c4",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/outdoor-skills-maps-and-compass-scavenger-hunt",
-      "sessions": 1
-    },
-    {
-      "id": "parks-c8dfd1cb23b3",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/birding-winter-waterfowl1",
-      "sessions": 1
-    },
-    {
-      "id": "parks-7ed619396693",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/discovery-hike-winter-wildlife",
-      "sessions": 1
-    },
-    {
-      "id": "parks-a08a7719d341",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/winter-woods-in-nature-exploration-hike",
-      "sessions": 1
-    },
-    {
-      "id": "parks-2038b0081281",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/festival-of-lights-chanukah",
-      "sessions": 1
-    },
-    {
-      "id": "parks-9e886d670cf3",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/family-holiday-celebration-at-the-castle-in-fort-totten",
-      "sessions": 1
-    },
-    {
-      "id": "parks-fc079389bf3b",
-      "url": "https://www.nycgovparks.org/events/2026/12/06/holiday-festival-tree-lighting-celebration",
-      "sessions": 1
-    },
-    {
-      "id": "parks-a499666d8024",
-      "url": "https://www.nycgovparks.org/events/2026/12/09/monthly-nature-exploration-hike-series",
-      "sessions": 1
+      "url": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
+      "sessions": 3
     },
     {
       "id": "parks-69bba87b5ab6",
       "url": "https://www.nycgovparks.org/events/2026/12/10/hot-cocoa-grinch",
-      "sessions": 1
-    },
-    {
-      "id": "parks-d69a2f8a71ee",
-      "url": "https://www.nycgovparks.org/events/2026/12/10/ugly-sweater-decorating-party",
       "sessions": 1
     },
     {
@@ -389,24 +317,14 @@
       "sessions": 1
     },
     {
+      "id": "parks-d69a2f8a71ee",
+      "url": "https://www.nycgovparks.org/events/2026/12/11/ugly-sweater-decorating-party",
+      "sessions": 1
+    },
+    {
       "id": "parks-e81f2f56e524",
       "url": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
       "sessions": 2
-    },
-    {
-      "id": "parks-66c237123841",
-      "url": "https://www.nycgovparks.org/events/2026/12/12/birding-winter-waterfowl",
-      "sessions": 1
-    },
-    {
-      "id": "parks-ca7d017363d4",
-      "url": "https://www.nycgovparks.org/events/2026/12/12/geology-queens-rocks",
-      "sessions": 1
-    },
-    {
-      "id": "parks-3c40c7752a14",
-      "url": "https://www.nycgovparks.org/events/2026/12/12/natures-workshop-nature-wreath-making1",
-      "sessions": 1
     },
     {
       "id": "parks-0694c7d943fd",
@@ -414,8 +332,88 @@
       "sessions": 1
     },
     {
+      "id": "parks-fd32c83e1c67",
+      "url": "https://www.nycgovparks.org/events/2026/12/13/wondrous-winter-holiday-crafts",
+      "sessions": 1
+    },
+    {
+      "id": "parks-8aea46b84fc5",
+      "url": "https://www.nycgovparks.org/events/2026/12/17/winter-solstice-wishes",
+      "sessions": 1
+    },
+    {
+      "id": "parks-44118f272b1d",
+      "url": "https://www.nycgovparks.org/events/2026/12/18/holiday-in-the-heights",
+      "sessions": 1
+    },
+    {
+      "id": "parks-273fd98b26ea",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/family-art-project-winter-silhouettes",
+      "sessions": 2
+    },
+    {
+      "id": "parks-3bed03d86666",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/greenbelts-holiday-celebration-brunch-with-santa",
+      "sessions": 1
+    },
+    {
+      "id": "parks-fe6fd4371952",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/holiday-toy-giveaway",
+      "sessions": 1
+    },
+    {
+      "id": "parks-ee4ebf192998",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/nyc-parks-celebrates-world-basketball-day-youth-coed-clinic",
+      "sessions": 1
+    },
+    {
+      "id": "parks-8b80d2364d8f",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/winter-wonders-story-time-and-craft",
+      "sessions": 1
+    },
+    {
+      "id": "parks-25aa384ebaef",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/nyc-parks-celebrates-world-basketball-day-girls-high-school-aged-exhibition-game",
+      "sessions": 1
+    },
+    {
+      "id": "parks-d4c764fa2f53",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/prehistoric-new-york",
+      "sessions": 1
+    },
+    {
+      "id": "parks-2413b8778656",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/the-wonders-of-winter",
+      "sessions": 1
+    },
+    {
+      "id": "parks-b87d86dec752",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/kids-on-the-move-moving-into-the-new-year",
+      "sessions": 1
+    },
+    {
+      "id": "parks-4b46eeec8adc",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/nyc-parks-celebrates-world-basketball-day-boys-high-school-aged-exhibition-game",
+      "sessions": 1
+    },
+    {
+      "id": "parks-a499666d8024",
+      "url": "https://www.nycgovparks.org/events/2026/12/09/monthly-nature-exploration-hike-series",
+      "sessions": 1
+    },
+    {
+      "id": "parks-66c237123841",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/birding-winter-waterfowl",
+      "sessions": 1
+    },
+    {
       "id": "parks-5aed07b2c813",
       "url": "https://www.nycgovparks.org/events/2026/12/12/hiking-club-series-cass-gallagher-trail",
+      "sessions": 1
+    },
+    {
+      "id": "parks-3c40c7752a14",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/natures-workshop-nature-wreath-making1",
       "sessions": 1
     },
     {
@@ -431,11 +429,6 @@
     {
       "id": "parks-19095b69bcda",
       "url": "https://www.nycgovparks.org/events/2026/12/12/winter-tree-id",
-      "sessions": 1
-    },
-    {
-      "id": "parks-fd32c83e1c67",
-      "url": "https://www.nycgovparks.org/events/2026/12/13/wondrous-winter-holiday-crafts",
       "sessions": 1
     },
     {
@@ -476,6 +469,166 @@
     {
       "id": "parks-fe51940b78f2",
       "url": "https://www.nycgovparks.org/events/2026/12/13/astronomy-geminids-meteor-shower",
+      "sessions": 1
+    },
+    {
+      "id": "parks-a90e747a01dd",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/birding-bald-eagle-watch",
+      "sessions": 1
+    },
+    {
+      "id": "parks-d5578fe0abf1",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/hiking-club-series-john-muir-trail",
+      "sessions": 1
+    },
+    {
+      "id": "parks-4d0b85fe36c6",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/discovery-hike-animal-adaptations",
+      "sessions": 1
+    },
+    {
+      "id": "parks-91958245f673",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/natures-workshop-holiday-tea-time",
+      "sessions": 1
+    },
+    {
+      "id": "parks-67e84a481e50",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/natures-workshop-winter-nature-crafts",
+      "sessions": 1
+    },
+    {
+      "id": "parks-0a9a79e00fbe",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/seal-exploration",
+      "sessions": 1
+    },
+    {
+      "id": "parks-119bd7fca96c",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/birding-winter-birds",
+      "sessions": 1
+    },
+    {
+      "id": "parks-86abf0a1ec1b",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/gather-around-the-campfire-nature-story-time",
+      "sessions": 1
+    },
+    {
+      "id": "parks-663c605aa988",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/birding-winter-birds",
+      "sessions": 1
+    },
+    {
+      "id": "parks-08ce964a7c0b",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/animal-adaptations-tails-and-teeth",
+      "sessions": 1
+    },
+    {
+      "id": "parks-5cd6de72b177",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/outdoor-skills-advanced-firemaking",
+      "sessions": 1
+    },
+    {
+      "id": "parks-038109d5efa4",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/winter-solstice-evergreen-tree-id-hike",
+      "sessions": 1
+    },
+    {
+      "id": "parks-c8a2da32a0e1",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/natures-workshop-handmade-holiday-ornaments",
+      "sessions": 1
+    },
+    {
+      "id": "parks-39081b203b6c",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/winter-solstice-campfire-and-storytelling",
+      "sessions": 1
+    },
+    {
+      "id": "parks-90bc2e79504e",
+      "url": "https://www.nycgovparks.org/events/2026/12/19/winter-solstice-ball",
+      "sessions": 1
+    },
+    {
+      "id": "parks-5360f8027c1d",
+      "url": "https://www.nycgovparks.org/events/2026/12/20/127th-annual-audubon-christmas-bird-count",
+      "sessions": 1
+    },
+    {
+      "id": "parks-03760a4f61e9",
+      "url": "https://www.nycgovparks.org/events/2026/12/15/elf-on-a-shelf-2026",
+      "sessions": 1
+    },
+    {
+      "id": "parks-e42980894855",
+      "url": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-cb204d248864",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-soundview-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-13f6e142ace6",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-crocheron-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-19a923bb21bb",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-astoria-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-fdc22f0d10db",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-inwood-hill-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-153e15c74ebf",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-st-marys-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-a743c4866b36",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-canarsie-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-2fe8b56d9360",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-92077f551354",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/its-my-park-at-brookville-park2",
+      "sessions": 1
+    },
+    {
+      "id": "parks-03588bde9c30",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/wagner-college-childrens-learn-to-swim-level-1",
+      "sessions": 2
+    },
+    {
+      "id": "parks-5b186168fe83",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/wagner-college-childrens-learn-to-swim-level-2",
+      "sessions": 2
+    },
+    {
+      "id": "parks-ecbbd8d9a77a",
+      "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-642bcb08e81f",
+      "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-marine-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-310cbfd84919",
+      "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-conference-house-park",
+      "sessions": 2
+    },
+    {
+      "id": "parks-ca7d017363d4",
+      "url": "https://www.nycgovparks.org/events/2026/12/12/geology-queens-rocks",
       "sessions": 1
     }
   ]

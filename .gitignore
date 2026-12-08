@@ -37,6 +37,7 @@
 !/tests/nassau.test.mjs
 !/tests/edition.test.mjs
 !/tests/december-edition.test.mjs
+!/tests/december8-edition.test.mjs
 !/tests/collector.py
 !/tests/browser.mjs
 **/*.env
